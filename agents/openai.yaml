@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 演员导演"
+  short_description: "Turn simple plots into realistic cinematic acting prompts"
+  default_prompt: "Use $direct-ai-actor-performance to turn a simple plot into a realistic cinematic acting prompt."
